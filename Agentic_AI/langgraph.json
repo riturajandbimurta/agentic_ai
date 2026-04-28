@@ -1,8 +1,8 @@
 {
         "dependencies":["."],
         "graphs":{
-            "agent" : "./supervised_multi_ai_agent.py:agent"
+            "agent" : "./Ceo_driven_hierarchical_multi_AIagent.py:agent"
         },
-        "env":"./env"
+        "env":"./.env"
 
 }
